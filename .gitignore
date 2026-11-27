@@ -1,0 +1,45 @@
+
+# ==========================================
+# NetPulse Security - Git Ignore
+# ==========================================
+
+# Compiled executables
+*.exe
+*.dll
+*.o
+*.obj
+*.pdb
+
+# Build files and directories
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# SQLite databases and temporary files
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Environment variables
+.env
+.env.*
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
